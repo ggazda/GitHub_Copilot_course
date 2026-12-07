@@ -1,0 +1,12 @@
+{
+  "skills": {
+    "db": {
+      "commit": "20ba82480463d705987a033feb0d6aabf7b54956",
+      "computedHash": "4a7fac29d210c2a1c54f3a292c36c84a737c51d4ece84e1f934022f03bb27b05",
+      "skillPath": "db/SKILL.md",
+      "source": "oracle/skills",
+      "sourceType": "github"
+    }
+  },
+  "version": 2
+}
